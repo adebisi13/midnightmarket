@@ -25,33 +25,53 @@ export default function Home() {
     <div>
       <section className="relative overflow-hidden">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-10">
+          {/* <HeroBanner>
+           <div className="grid gap-8 lg:grid-cols-2 items-center">
+  <div>
+    <h1 className="text-4xl sm:text-5xl font-extrabold tracking-tight">
+      Shop the Night
+    </h1>
+    <p className="mt-4 text-slate-300">
+      Discover curated products with a sleek midnight vibe. Smooth browsing, fast checkout, real-time chat.
+    </p>
+    <div className="mt-6 flex gap-3">
+      <a href="#featured" className="btn btn-primary">Featured</a>
+      <a href="/products" className="btn">Explore All</a>
+    </div>
+  </div>
+  <div className="rounded-2xl bg-gradient-to-br from-midnight-900 to-midnight-800 p-1 shadow-glow">
+    <div className="rounded-2xl bg-midnight-950 p-4">
+      <Swiper slidesPerView={1} spaceBetween={16} className="rounded-xl">
+        {featured.map(p => (
+          <SwiperSlide key={p.id}>
+            <ImageWithFallback
+              src={p.image}
+              alt={p.title}
+              className="h-64 w-full object-cover rounded-xl" 
+              topic="product"
+              width={1200}
+              height={640}
+            />
+          </SwiperSlide>
+        ))}
+      </Swiper>
+    </div>
+  </div>
+</div>
+
+          </HeroBanner> */
           <HeroBanner>
-            <div className="grid gap-8 lg:grid-cols-2 items-center">
-              <div>
-                <h1 className="text-4xl sm:text-5xl font-extrabold tracking-tight">
-                  Shop the Night
-                </h1>
-                <p className="mt-4 text-slate-300">
-                  Discover curated products with a sleek midnight vibe. Smooth browsing, fast checkout, real-time chat.
-                </p>
-                <div className="mt-6 flex gap-3">
-                  <a href="#featured" className="btn btn-primary">Featured</a>
-                  <a href="/products" className="btn">Explore All</a>
-                </div>
-              </div>
-              <div className="rounded-2xl bg-gradient-to-br from-midnight-900 to-midnight-800 p-1 shadow-glow">
-                <div className="rounded-2xl bg-midnight-950 p-4">
-                  <Swiper slidesPerView={1} spaceBetween={16} className="rounded-xl">
-                    {featured.map(p => (
-                      <SwiperSlide key={p.id}>
-                        <ImageWithFallback src={p.image} alt={p.title} className="h-64 w-full object-cover rounded-xl" topic="product" width={1200} height={640} />
-                      </SwiperSlide>
-                    ))}
-                  </Swiper>
-                </div>
-              </div>
-            </div>
-          </HeroBanner>
+  <h1 className="text-3xl sm:text-5xl font-bold text-white">
+    Welcome to Midnight Market
+  </h1>
+  <p className="mt-4 text-gray-300 max-w-xl mx-auto">
+    Discover, shop, and experience something amazing.
+  </p>
+  <button className="mt-6 px-6 py-3 rounded-lg bg-accent-500 text-white font-medium">
+    Get Started
+  </button>
+</HeroBanner>
+}
         </div>
       </section>
 
